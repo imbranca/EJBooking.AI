@@ -1,0 +1,81 @@
+
+> ejbooking.ai@1.0.0 dev
+> tsx watch src/server.ts
+
+ cause: undefined,
+      url: 'https://api.openai.com/v1/responses',
+      requestBodyValues: {
+        model: 'gpt-6-luna',
+        input: [
+          {
+            role: 'system',
+            content: '\n' +
+              '      You are the EJBooking virtual assistant.\n' +
+              '      Help users with memberships, bookings\n' +
+              '      and general judo gym information.\n' +
+              '    '
+          },
+          { role: 'user', content: [Array] }
+        ],
+        temperature: undefined,
+        top_p: undefined,
+        max_output_tokens: undefined,
+        conversation: undefined,
+        max_tool_calls: undefined,
+        metadata: undefined,
+        parallel_tool_calls: undefined,
+        previous_response_id: undefined,
+        store: undefined,
+        user: undefined,
+        instructions: undefined,
+        service_tier: undefined,
+        include: undefined,
+        prompt_cache_key: undefined,
+        prompt_cache_options: undefined,
+        prompt_cache_retention: undefined,
+        safety_identifier: undefined,
+        top_logprobs: undefined,
+        truncation: undefined,
+        tools: undefined,
+        tool_choice: undefined
+      },
+      statusCode: 429,
+      responseHeaders: {
+        'access-control-expose-headers': 'X-Request-ID, Server-Timing-Total, X-OpenAI-Inference-Capacity-Reason, CF-Ray, CF-Ray',
+        'alt-svc': 'h3=":443"; ma=86400',
+        'cf-cache-status': 'DYNAMIC',
+        'cf-ray': 'a719f16f3e085b5d-VIE',
+        connection: 'keep-alive',
+        'content-length': '262',
+        'content-type': 'application/json',
+        date: 'Tue, 29 Dec 2026 15:47:24 GMT',
+        'openai-organization': 'productivitycalendar',
+        'openai-processing-ms': '104',
+        'openai-project': 'proj_AwgiC82zyAaQWVvSCPcuFDUd',
+        'openai-version': '2020-10-01',
+        server: 'cloudflare',
+        'set-cookie': '__cf_bm=4FPm1h2Ni3AnVHIZy9176wbP589kaMOJaYnx02EzoEM-1798559244.6724274-1.0.1.1-JFM6BVpNsNbTT1.RZGDesI1l6HZbJHI6YjIi7hgtVWhuYYvO9RP.BERgyZXRKyOzbKfrPutGoI5S3C32.1ELlQ4WOwhf_fZj7sIegzS.sN1wCqBZhxWpDIVJGzPn.iQJ; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=api.openai.com; Expires=Tue, 29 Dec 2026 16:17:24 GMT',
+        'strict-transport-security': 'max-age=31536000; includeSubDomains; preload',
+        'x-content-type-options': 'nosniff',
+        'x-request-id': 'req_593f2fc4f1fe499b860b73d41f19124f'
+      },
+      responseBody: '{\n' +
+        '  "error": {\n' +
+        '    "code": "credit_balance_exhausted",\n' +
+        '    "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",\n' +
+        '    "param": null,\n' +
+        '    "type": "insufficient_quota"\n' +
+        '  }\n' +
+        '}',
+      isRetryable: true,
+      data: {
+        error: {
+          message: 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.',
+          type: 'insufficient_quota',
+          param: null,
+          code: 'credit_balance_exhausted'
+        }
+      },
+      Symbol(vercel.ai.error): true,
+      Symbol(vercel.ai.error.AI_APICallError): true
+    },
